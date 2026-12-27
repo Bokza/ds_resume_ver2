@@ -17,7 +17,10 @@
   --color-accent-900: #312e81;
 }
 
+/* 노트북 폭 1512까지는 그대로, 큰 모니터로 갈수록 커져 폭 2560에서 120%가 된다.
+   크기가 모두 rem이라 배치와 줄바꿈은 그대로 두고 전체가 함께 커진다 */
 html {
+  font-size: clamp(100%, 71.1% + 0.3056vw, 120%);
   scroll-behavior: smooth;
   scroll-padding-top: 4.5rem;
 }
@@ -43,6 +46,7 @@ body {
   }
 
   html {
+    font-size: 100%;
     color-scheme: light;
   }
 

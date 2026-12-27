@@ -10,7 +10,7 @@ export function Career() {
         <ol className="relative space-y-10 print:space-y-4 border-l border-slate-200 pl-8 dark:border-slate-800">
           {careers.map((career) => (
             <li key={career.company} className="relative">
-              <span className="absolute -left-[calc(2rem+5px)] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-slate-50 dark:ring-slate-900/40" />
+              <span className="absolute -left-[2.3125rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-slate-50 dark:ring-slate-900/40" />
               <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">
                 {career.period}
               </p>
