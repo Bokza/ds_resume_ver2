@@ -1,10 +1,12 @@
 import profileImg from '../assets/profile.jpeg';
 import { personal } from '../data/resume';
 
-const contactLinks = [
+const contactLinks: { label: string; value: string; href: string; download?: string }[] = [
   { label: 'Email', value: personal.email, href: `mailto:${personal.email}` },
   { label: 'Portfolio', value: '포트폴리오', href: personal.portfolio },
   { label: 'Career Doc', value: '경력기술서', href: personal.careerDoc },
+  // 만들어 둔 PDF를 받는다. 글을 고치면 pnpm pdf로 다시 뽑고, 받는 파일의 이름은 vercel.json에서도 보낸다
+  { label: 'PDF', value: 'PDF 받기', href: '/jaebok-lee-resume.pdf', download: '이재복_이력서.pdf' },
 ];
 
 export function Hero() {
@@ -43,9 +45,10 @@ export function Hero() {
               <a
                 key={link.label}
                 href={link.href}
+                download={link.download}
                 target={link.href.startsWith('http') ? '_blank' : undefined}
                 rel={link.href.startsWith('http') ? 'noreferrer' : undefined}
-                className="rounded-full border border-slate-200 px-4 py-1.5 text-sm font-medium text-slate-700 transition hover:border-accent-300 hover:text-accent-700 dark:border-slate-700 dark:text-slate-300 dark:hover:border-accent-600 dark:hover:text-accent-400"
+                className={`rounded-full border border-slate-200 px-4 py-1.5 text-sm font-medium text-slate-700 transition hover:border-accent-300 hover:text-accent-700 dark:border-slate-700 dark:text-slate-300 dark:hover:border-accent-600 dark:hover:text-accent-400 ${link.download ? 'print:hidden' : ''}`}
               >
                 {link.value}
                 {link.href.startsWith('http') && ' ↗'}

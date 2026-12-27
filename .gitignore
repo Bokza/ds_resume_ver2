@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 *.pdf
+!/public/jaebok-lee-resume.pdf
 
 # Environment variables / secrets
 .env
