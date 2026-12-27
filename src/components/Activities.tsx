@@ -7,15 +7,15 @@ export function Activities() {
       <div className="mx-auto max-w-5xl">
         <SectionHeading eyebrow="05" title="Activities" />
 
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2 print:gap-4">
           {activities.map((activity) => (
             <div
               key={activity.name}
-              className="rounded-xl border border-slate-200 p-5 print:break-inside-avoid dark:border-slate-800"
+              className="rounded-xl border border-slate-200 p-5 print:p-4 print:break-inside-avoid dark:border-slate-800"
             >
               <div className="flex items-baseline justify-between gap-2">
                 <h3 className="font-bold text-slate-900 dark:text-slate-100">{activity.name}</h3>
-                <span className="font-mono text-xs text-slate-400 dark:text-slate-500">
+                <span className="shrink-0 font-mono text-xs text-slate-400 dark:text-slate-500">
                   {activity.period}
                 </span>
               </div>
@@ -36,7 +36,13 @@ export function Activities() {
               )}
 
               {activity.result && (
-                <p className="mt-3 inline-flex w-fit items-center gap-1.5 rounded-full bg-accent-50 px-3 py-1 text-xs font-semibold text-accent-700 dark:bg-accent-500/10 dark:text-accent-300">
+                <p
+                  className={`mt-3 inline-flex w-fit items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold ${
+                    activity.award
+                      ? "bg-amber-100 text-amber-900 ring-1 ring-amber-300 dark:bg-amber-400/15 dark:text-amber-200 dark:ring-amber-400/40"
+                      : "bg-accent-50 text-accent-700 dark:bg-accent-500/10 dark:text-accent-300"
+                  }`}
+                >
                   {activity.result}
                 </p>
               )}

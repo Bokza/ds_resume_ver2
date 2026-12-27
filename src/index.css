@@ -54,7 +54,17 @@ body {
 
   /* 구역 사이를 좁히고, 제목이 쪽 맨 아래에 홀로 남지 않게 한다 */
   section {
-    padding-block: 1.5rem;
+    padding-block: 1.25rem;
+  }
+
+  /* 경력 세 곳이 첫 쪽에 모두 들어가게 한다 */
+  #home {
+    padding-block: 0 0.25rem;
+  }
+
+  /* 마지막 구역의 아래 여백이 빈 쪽을 만들지 않게 한다 */
+  #about {
+    padding-bottom: 0;
   }
 
   section > div > div:first-child:not(:last-child) {
@@ -75,5 +85,12 @@ body {
   #about .grid > div,
   #about ul.grid {
     break-inside: avoid;
+  }
+
+  /* 자기소개 문단은 쪽 사이에서 이어지게 해 빈 곳을 남기지 않는다 */
+  #about p {
+    break-inside: auto;
+    orphans: 3;
+    widows: 3;
   }
 }

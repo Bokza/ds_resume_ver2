@@ -7,30 +7,21 @@ export function Skills() {
       <div className="mx-auto max-w-5xl">
         <SectionHeading eyebrow="03" title="Skills" />
 
-        <div className="grid gap-8 sm:grid-cols-2">
+        <div className="grid gap-8 sm:grid-cols-2 print:grid-cols-3 print:gap-4">
           {skillCategories.map((category) => (
             <div key={category.title}>
-              <h3 className="mb-4 text-sm font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">
+              <h3 className="mb-4 print:mb-2 text-sm font-semibold tracking-wide text-slate-400 dark:text-slate-500">
                 {category.title}
               </h3>
               <div className="flex flex-wrap gap-2">
-                {category.items.map((item, i) => {
-                  const tag = (value: string) => (
-                    <span
-                      key={value}
-                      className="inline-block rounded-md bg-slate-100 px-2.5 py-1 text-sm font-medium text-slate-800 dark:bg-slate-800 dark:text-slate-200"
-                    >
-                      {value}
-                    </span>
-                  );
-                  return Array.isArray(item) ? (
-                    <div key={i} className="flex gap-2">
-                      {item.map(tag)}
-                    </div>
-                  ) : (
-                    tag(item)
-                  );
-                })}
+                {category.items.map((item) => (
+                  <span
+                    key={item}
+                    className="inline-block rounded-md bg-slate-100 px-2.5 py-1 text-sm font-medium text-slate-800 dark:bg-slate-800 dark:text-slate-200"
+                  >
+                    {item}
+                  </span>
+                ))}
               </div>
             </div>
           ))}

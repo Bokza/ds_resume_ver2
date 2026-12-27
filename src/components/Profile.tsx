@@ -15,7 +15,7 @@ export function Profile() {
             <p className="font-medium text-slate-900 dark:text-slate-100">
               {education.school}{" "}
               <span className="font-normal text-slate-500 dark:text-slate-400">
-                {education.major} (GPA {education.gpa})
+                {education.major}, 학점 {education.gpa}
               </span>
             </p>
             <ul className="mt-3 space-y-1.5">
