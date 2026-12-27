@@ -8,7 +8,7 @@ export const personal = {
   location: '서울 관악구',
   phone: '010-6426-9707',
   email: 'j_be_@naver.com',
-  portfolio: 'https://ds-portfolio-white.vercel.app/',
+  portfolio: 'https://ds-portfolio-v2.vercel.app/',
   careerDoc: 'https://ds-workexperience-ver2-seven.vercel.app/',
 };
 
