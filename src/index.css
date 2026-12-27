@@ -51,4 +51,29 @@ body {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
+
+  /* 구역 사이를 좁히고, 제목이 쪽 맨 아래에 홀로 남지 않게 한다 */
+  section {
+    padding-block: 1.5rem;
+  }
+
+  section > div > div:first-child:not(:last-child) {
+    margin-bottom: 1.25rem;
+  }
+
+  section > div > div:first-child,
+  h3,
+  h4,
+  h5,
+  h6 {
+    break-after: avoid;
+  }
+
+  li,
+  p,
+  #skills .grid > div,
+  #about .grid > div,
+  #about ul.grid {
+    break-inside: avoid;
+  }
 }

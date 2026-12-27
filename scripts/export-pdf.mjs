@@ -21,6 +21,8 @@ await page.emulateMediaType("print");
 await page.pdf({
   path: OUTPUT,
   format: "A4",
+  // 카드 묶음이 한 쪽에 들어가는 크기. 1로 두면 제목만 남는 쪽이 생긴다
+  scale: 0.85,
   printBackground: true,
   margin: { top: "12mm", bottom: "12mm", left: "12mm", right: "12mm" },
 });

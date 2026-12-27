@@ -66,7 +66,7 @@ export function AboutMe() {
               activeTab === section.id ? 'block' : 'hidden print:block'
             } ${index > 0 ? 'print:mt-6' : ''}`}
           >
-            <h4 className="hidden text-sm font-semibold text-slate-900 print:block dark:text-slate-100">
+            <h4 className="hidden text-sm font-semibold text-slate-900 print:mb-3 print:block dark:text-slate-100">
               {section.title}
             </h4>
 
