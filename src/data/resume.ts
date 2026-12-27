@@ -3,7 +3,7 @@ export const personal = {
   nameEn: 'Jaebok',
   role: 'Data Scientist',
   tagline: '데이터를 분석하는 것에서 끝나지 않고, 실제 서비스에서 활용되어 고객과 비즈니스에 가치를 만들어내는 데이터 사이언티스트 이재복입니다.',
-  birth: '1998년생 (27세)',
+  birth: '1998년생',
   military: '군필 · 육군 병장 만기전역 (2018.08 - 2020.03)',
   location: '서울 관악구',
   phone: '010-6426-9707',
@@ -40,6 +40,16 @@ export type Career = {
 };
 
 export const careers: Career[] = [
+  {
+    company: '팬오션',
+    period: '2026.11 ~ 현재',
+    role: 'Data Scientist',
+    bullets: [
+      '사내 자료를 찾아 출처와 함께 답하는 RAG 챗봇 개발·운영 — 검색 시간 p95 5.61초 → 1.31초',
+      '10년치 선박 위치 2.6억 행을 SQL로 조회하는 데이터 레이크 구축 — 원본 613GB → 16.6GB',
+      '공선 현황 대시보드 개발·운영 — 세계 지도로 보여 주고 최근 1년 평균과 비교',
+    ],
+  },
   {
     company: '이에이엔테크놀로지',
     period: '2024.10 ~ 2026.06',
