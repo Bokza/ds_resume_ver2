@@ -66,7 +66,7 @@ export const careers: Career[] = [
   {
     company: '라임솔루션',
     period: '2023.05 ~ 2024.06',
-    role: '공공SI사업부 · 사원 · Data Analyst · 1년 2개월',
+    role: '공공SI사업 1본부 · 사원 · Data Analyst · 1년 2개월',
     bullets: [
       '저수지 수위 예측 서비스의 데이터 분석, 시계열 예측 모델, 실시간 예측 API 개발',
       '12시간 앞선 예측으로 주민 대피와 수문 조작 판단 지원',
